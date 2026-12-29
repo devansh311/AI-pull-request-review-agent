@@ -106,6 +106,34 @@ flowchart TD
 
 ---
 
+## 📁 Project Structure
+
+```text
+backend/
+├── agents/             # Specialist review agents
+├── core/               # Application settings
+├── economics/          # Model pricing and budget controls
+├── evaluation/         # Review evaluation and scoring
+├── hitl/               # Human review and publication workflow
+├── integrations/       # GitHub, diff parsing, and DeepSeek clients
+├── job_queue/          # ARQ workers and webhook dispatch
+├── memory/             # Repository indexing and context retrieval
+├── models/             # Review finding models
+├── observability/      # Review and usage persistence
+├── orchestrator/       # LangGraph review workflow
+├── security/           # Secret masking and security helpers
+├── webhook_receiver/   # Webhook validation and inbox
+├── dashboard.html      # Human review dashboard
+└── main.py             # FastAPI application
+prompts/
+└── templates/          # Specialist agent prompt templates
+scripts/
+└── migrations/         # PostgreSQL/TimescaleDB schema migrations
+tests/                  # Unit and integration tests
+```
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -126,7 +154,7 @@ Before setting up the project, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/gaditya80202-netizen/Ai-pull-request-review-agent.git
+git clone https://github.com/devansh311/AI-pull-request-review-agent.git
 cd Ai-pull-request-review-agent
 ```
 
@@ -335,7 +363,7 @@ python -m pytest -q
 
 ## 📁 Project Repository
 
-**GitHub:** [devansh311/Ai-pull-request-review-agent](https://github.com/devansh311)
+**GitHub:** [devansh311/AI-pull-request-review-agent](https://github.com/devansh311/AI-pull-request-review-agent)
 
 ---
 
