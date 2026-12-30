@@ -88,6 +88,13 @@ flowchart TD
 | 🛡️ Human-in-the-loop | A dashboard allows review inspection and explicit publication approval. |
 | 💬 Safe publication | Publishes a GitHub COMMENT review rather than approving or merging a PR. |
 
+### Evaluation and Operational Safeguards
+
+- The evaluation framework checks whether findings match expected files and lines, and summarizes true positives, false positives, false negatives, and clean-control results.
+- The included synthetic benchmark is an initial quality check only; it is not sufficient evidence to enable automatic review posting.
+- Daily LLM budget reservations are enforced atomically, and model usage and estimated costs can be recorded for review operations.
+- Webhook deliveries are tracked in a durable inbox to support duplicate detection and retry handling.
+
 ## 🧰 Technology Stack
 
 | Component | Technology |
